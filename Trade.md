@@ -1,1 +1,1 @@
-# Cli Command - _**Trade**_
+# Cli Command - _**trade**_
